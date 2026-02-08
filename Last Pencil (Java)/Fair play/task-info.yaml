@@ -1,0 +1,16 @@
+type: edu
+files:
+  - name: src/lastpencil/Main.java
+    visible: true
+    learner_created: false
+  - name: test/LastPencilTest.java
+    learner_created: false
+  - name: src/lastpencil/ValidationUtils.java
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/341/stages/2008/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Sun, 08 Feb 2026 20:17:45 UTC"
+record: 4
